@@ -1,0 +1,2 @@
+# DeskPulse Proguard Rules
+
